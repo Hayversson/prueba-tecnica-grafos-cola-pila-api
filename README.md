@@ -11,3 +11,17 @@ Instrucciones para ejecutar:
    python grafo_alcanzabilidad.py
    ó usa F5 para ejecutar el programa
 
+### Cola (FIFO):
+Este ejercicio simula el funcionamiento de una cola FIFO a partir de una secuencia de operaciones ENQUEUE (poner persona el cola) y DEQUEUE (atender el primero de la cola). El objetivo es reproducir el orden real de atención y devolver la lista de personas en el orden en que fueron atendidas.
+
+Instrucciones para ejecutar:
+1. Tener Python 3 instalado.
+2. Guardar el archivo como cola_FIFO.py
+4. En caso de necesitar probar otros valores modifique la lista de operaciones (operations).
+3. Ejecuta en consola:
+   python cola_FIFO.py
+   ó usa F5 para ejecutar el programa
+
+
+
+
