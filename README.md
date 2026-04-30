@@ -23,5 +23,13 @@ Instrucciones para ejecutar:
    ó usa F5 para ejecutar el programa
 
 
+### Pila (LIFO):
+El ejercicio consiste en verificar si una cadena de paréntesis está correctamente balanceada. Para ello, se recorre la cadena y se almacenan los símbolos de apertura, validando que cada símbolo de cierre coincida con el último abierto. Si hay desorden o faltan cierres, la cadena no es válida.
 
+Instrucciones para ejecutar:
+1. Tener Python 3 instalado.
+2. Guardar el archivo como pila_LIFO.py
+3. Ejecuta en consola:
+   python pila_LIFO.py
+   ó usa F5 para ejecutar el programa
 
