@@ -19,6 +19,7 @@ def isBalanced(string):
 
 # Prueba
 print(isBalanced("([]){}"))  # True
+print(isBalanced(")("))  # False
 print(isBalanced("([)]"))    # False
 print(isBalanced("((("))     # False
 print(isBalanced(""))        # True
